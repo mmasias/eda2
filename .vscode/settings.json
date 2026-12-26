@@ -18,5 +18,14 @@
         "titleBar.inactiveBackground": "#0b90cc99",
         "titleBar.inactiveForeground": "#e7e7e799"
     },
-    "peacock.color": "#0b90cc"
+    "peacock.color": "#0b90cc",
+    "java.project.sourcePaths": [
+        "src/hashing/tabla",
+        "src/hashing/integridad",
+        "src/complejidad",
+        "src/inmutabilidad",
+        "src/ordenYbusqueda",
+        "src/recursividad"
+    ],
+    "java.project.referencedLibraries": []
 }
